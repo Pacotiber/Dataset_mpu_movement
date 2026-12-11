@@ -11,7 +11,7 @@ Toutes les données sont sur `main`, avec un dossier par personne. Chaque dossie
 | [`maxime/`](maxime) | Maxime | 5 classes x 200 répétitions, 100 Hz, normalisées (`<classe>/`) |
 | [`jolann/`](jolann) | Jolann | 6 classes x 100 répétitions (`jolann_<classe>_NNN.csv`) |
 | [`aude/`](aude) | Aude | 5 classes x 100 répétitions, 300 Hz (`classes/`) |
-| [`oscar/`](oscar) | Oscar | 6 classes, 100 Hz, réelles et synthétiques (`classes/`) |
+| [`oscar/`](oscar) | Oscar | 6 classes, 100 Hz, réelles et synthétiques, normalisées (z-score par axe, colonnes `ax..gz`) (`classes/`) |
 | [`mahel/`](mahel) | Mahel | 5 classes x 200 répétitions, 100 Hz, normalisées (`<classe>/`) |
 
 Chaque dossier qui a un `README.md` y décrit ses colonnes, ses unités et sa normalisation. Avant de mélanger plusieurs dossiers, vérifie qu'ils sont à la même fréquence et dans la même unité (brutes ou normalisées).
