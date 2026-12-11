@@ -6,8 +6,8 @@ Toutes les données sont sur `main`, avec un dossier par personne. Chaque dossie
 
 | Dossier | Personne | Contenu |
 |---|---|---|
-| [`paco/`](paco) | Paco | 10 séances, 713 répétitions (bruit, cercle, eclair, expe, huit, triangle). 300 Hz dans `raw/`, `classes/` et `normalized/` ; 100 Hz dans `100hz/` |
-| [`romain/`](romain) | Romain | 1039 répétitions réelles et synthétiques, 6 classes. 300 Hz dans `raw/`, `classes/` et `normalized/` ; 100 Hz dans `100hz/` |
+| [`paco/`](paco) | Paco | 10 séances, 713 répétitions (bruit, cercle, eclair, expe, huit, triangle). 300 Hz dans `classes/` et `normalized/` ; 100 Hz dans `100hz/`. Colonnes `ax..gz` seulement |
+| [`romain/`](romain) | Romain | 1039 répétitions réelles et synthétiques, 6 classes. 300 Hz dans `classes/` et `normalized/` ; 100 Hz dans `100hz/`. Colonnes `ax..gz` seulement |
 | [`maxime/`](maxime) | Maxime | 5 classes x 200 répétitions, 100 Hz, normalisées (`<classe>/`) |
 | [`jolann/`](jolann) | Jolann | 6 classes x 100 répétitions (`jolann_<classe>_NNN.csv`) |
 | [`aude/`](aude) | Aude | 5 classes x 100 répétitions, 300 Hz (`classes/`) |
