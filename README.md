@@ -1,24 +1,27 @@
-# Données de Maxime
+# Dataset MPU6050 : mouvements
 
-Enregistrements IMU d'un MPU6050 relié à une XIAO ESP32-S3, échantillonnés à **100 Hz**.
+Enregistrements IMU (accéléromètre + gyroscope) d'un MPU6050 relié à un ESP32, échantillonnés à **300 Hz**.
 
-| Classe | Répétitions |
+Les classes sont : bruit, cercle, eclair, expe, huit et triangle.
+
+Les données sont rangées par personne, une branche chacune :
+
+| Branche | Contenu |
 |---|---|
-| cercle | 200 |
-| eclair | 200 |
-| expe | 200 |
-| huit | 200 |
-| triangle | 200 |
+| [`data_paco`](../../tree/data_paco) | enregistrements de Paco : 10 séances, 713 répétitions |
+| [`data_romain`](../../tree/data_romain) | données de Romain : 1039 répétitions, réelles et synthétiques |
+| [`data_maxime`](../../tree/data_maxime) | données de Maxime : 5 classes x 200 répétitions, à 100 Hz, normalisées |
+| [`data_jolann`](../../tree/data_jolann) | données de Jolann : 100 répétitions de bruit (dossier `data-jolann/`) |
+| [`data_aude`](../../tree/data_aude) | Aude : données à venir |
 
-## Organisation
+Les branches `data_paco` et `data_romain` ont le même format :
+- `raw/` contient les séances complètes, en CSV avec leur fichier JSON de métadonnées ;
+- `classes/<classe>/` contient une répétition par fichier.
 
-`<classe>/maxime_<classe>_<n>_echantillon.csv` : une répétition par fichier, soit 2 s et 200 lignes.
+Les colonnes sont `session_id, segment_id, label, sample_idx, t, ax, ay, az, gx, gy, gz`. Les accélérations sont en g et les vitesses angulaires en °/s.
 
-Colonnes : `t_ms, ax_g, ay_g, az_g, gx_dps, gy_dps, gz_dps` (`t_ms` en ms depuis le début de la répétition).
+Pour récupérer une branche :
 
-Repère de la baguette : x vers la gauche, y vers le haut, z vers l'avant.
-
-## À savoir
-
-- Les valeurs sont **normalisées par fichier et par axe** : dans chaque fichier, chacun des 6 axes a une moyenne de 0 et une variance de 1.
-- Chaque classe contient de vrais gestes enregistrés et des gestes synthétiques fabriqués à partir de ces vrais gestes.
+```
+git clone -b data_paco https://github.com/Pacotiber/Dataset_mpu_movement.git
+```
