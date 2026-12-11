@@ -1,6 +1,11 @@
 # Dataset MPU6050 : mouvements (données de Romain)
 
-Données IMU de Romain : MPU6050, **300 Hz**. Ce sont des exemples réels et des exemples synthétiques, mélangés.
+Données IMU de Romain : MPU6050, enregistrées à **300 Hz** et aussi disponibles à **100 Hz**. Ce sont des exemples réels et des exemples synthétiques, mélangés.
+
+| Fréquence | Dossiers |
+|---|---|
+| **300 Hz** (enregistrement d'origine) | `raw/`, `classes/`, `normalized/` |
+| **100 Hz** (sous-échantillonné) | `100hz/raw/`, `100hz/classes/`, `100hz/normalized/` |
 
 Elles viennent de son fichier `dataset-imu-normalise.json`, au format `imu-axis-zscore-300hz-v1`. Elles ont été converties au même format que la branche `data_paco`.
 
@@ -21,7 +26,7 @@ Au total, 1039 répétitions : 313 réelles et 726 synthétiques. Les synthétiq
 
 - `raw/session_romain.csv` contient toutes les répétitions à la suite, séparées par 1 s.
 - `raw/session_romain.json` contient les métadonnées et la normalisation d'origine (`source_normalization`).
-- `classes/<classe>/<classe>_NNN.csv` contient une répétition par fichier, rangée par classe (par exemple `classes/eclair/eclair_001.csv`). Une répétition fait 2 s, soit 600 lignes.
+- `classes/<classe>/<classe>_NNN.csv` contient une répétition par fichier, rangée par classe (par exemple `classes/eclair/eclair_001.csv`). Une répétition fait 2 s, soit 600 lignes à 300 Hz et 200 lignes à 100 Hz.
 - `classes/correspondance.csv` indique, pour chaque fichier, son numéro de répétition (`segment_id`) dans `raw/session_romain.json`, où se trouve son origine, réelle ou synthétique.
 
 ## Colonnes
@@ -50,7 +55,7 @@ Pour retrouver ses valeurs normalisées, il suffit de recalculer z = (x − moye
 
 ## Données normalisées
 
-`normalized/classes/<classe>/<classe>_NNN.csv` contient les mêmes répétitions, avec les mêmes noms de fichiers, normalisées par axe : z = (x − moyenne) / écart-type.
+`normalized/classes/<classe>/<classe>_NNN.csv` contient les mêmes répétitions, avec les mêmes noms de fichiers, normalisées par axe : z = (x − moyenne) / écart-type. `100hz/normalized/` contient la même chose à 100 Hz.
 
 La normalisation utilisée est celle du dataset de Romain, la même sur les branches `data_paco` et `data_romain`. Les deux jeux sont donc directement comparables et peuvent être mélangés. Les valeurs sont dans `normalized/normalization.json` :
 
