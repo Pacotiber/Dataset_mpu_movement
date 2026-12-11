@@ -1,0 +1,48 @@
+# Dataset MPU6050 : mouvements (données de Romain)
+
+Données IMU de Romain : MPU6050, **300 Hz**. Ce sont des exemples réels et des exemples synthétiques, mélangés.
+
+Elles viennent de son fichier `dataset-imu-normalise.json`, au format `imu-axis-zscore-300hz-v1`. Elles ont été converties au même format que la branche `data_paco`.
+
+## Classes
+
+| Classe | Répétitions |
+|---|---|
+| bruit | 39 |
+| cercle | 200 |
+| eclair | 200 |
+| expe | 200 |
+| huit | 200 |
+| triangle | 200 |
+
+Au total, 1039 répétitions : 313 réelles et 726 synthétiques. Les synthétiques viennent des générateurs `LRF-IMU-VAE-fold01` et `TimeBridge-IMU-VE`. L'origine de chaque répétition est indiquée dans `raw/session_romain.json`, champ `segments[].origin`.
+
+## Organisation
+
+- `raw/session_romain.csv` contient toutes les répétitions à la suite, séparées par 1 s.
+- `raw/session_romain.json` contient les métadonnées et la normalisation d'origine (`source_normalization`).
+- `classes/<classe>/session_romain_segNNN.csv` contient une répétition par fichier, rangée par classe. Une répétition fait 2 s, soit 600 lignes.
+
+## Colonnes
+
+| Colonne | Contenu |
+|---|---|
+| `session_id`, `segment_id`, `label`, `sample_idx` | séance, répétition, classe, index de l'échantillon |
+| `t` | temps en secondes |
+| `ax`, `ay`, `az` | accélération en g |
+| `gx`, `gy`, `gz` | vitesse angulaire en °/s |
+
+## Normalisation
+
+Le fichier d'origine était normalisé : chaque valeur était un z-score, (x − moyenne) / écart-type par axe. Ici les valeurs ont été remises en g et °/s avec x = z × écart-type + moyenne, pour être comparables aux autres enregistrements.
+
+| Axe | Moyenne | Écart-type |
+|---|---|---|
+| ax (g) | 0.27674 | 0.75245 |
+| ay (g) | 0.07423 | 0.62756 |
+| az (g) | 0.74093 | 0.66059 |
+| gx (°/s) | -12.0744 | 114.6053 |
+| gy (°/s) | 19.3634 | 85.3334 |
+| gz (°/s) | 17.1487 | 118.8914 |
+
+Pour retrouver ses valeurs normalisées, il suffit de recalculer z = (x − moyenne) / écart-type.
