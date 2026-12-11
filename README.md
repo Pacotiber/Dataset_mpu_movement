@@ -12,7 +12,8 @@ Les données sont rangées par personne, une branche chacune :
 | [`data_romain`](../../tree/data_romain) | données de Romain : 1039 répétitions, réelles et synthétiques |
 | [`data_maxime`](../../tree/data_maxime) | données de Maxime : 5 classes x 200 répétitions, à 100 Hz, normalisées |
 | [`data_jolann`](../../tree/data_jolann) | données de Jolann : 6 classes x 100 répétitions (dossier `data-jolann/`) |
-| [`data_aude`](../../tree/data_aude) | Aude : données à venir |
+| [`data_aude`](../../tree/data_aude) | données d'Aude : 5 classes x 100 répétitions |
+| [`data_oscar`](../../tree/data_oscar) | données d'Oscar : 100 Hz, réelles et synthétiques (dossier `oscar/`) |
 
 Les branches `data_paco` et `data_romain` ont le même format :
 - `raw/` contient les séances complètes, en CSV avec leur fichier JSON de métadonnées ;
