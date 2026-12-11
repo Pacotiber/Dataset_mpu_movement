@@ -21,7 +21,8 @@ Au total, 1039 répétitions : 313 réelles et 726 synthétiques. Les synthétiq
 
 - `raw/session_romain.csv` contient toutes les répétitions à la suite, séparées par 1 s.
 - `raw/session_romain.json` contient les métadonnées et la normalisation d'origine (`source_normalization`).
-- `classes/<classe>/session_romain_segNNN.csv` contient une répétition par fichier, rangée par classe. Une répétition fait 2 s, soit 600 lignes.
+- `classes/<classe>/<classe>_NNN.csv` contient une répétition par fichier, rangée par classe (par exemple `classes/eclair/eclair_001.csv`). Une répétition fait 2 s, soit 600 lignes.
+- `classes/correspondance.csv` indique, pour chaque fichier, son numéro de répétition (`segment_id`) dans `raw/session_romain.json`, où se trouve son origine, réelle ou synthétique.
 
 ## Colonnes
 
