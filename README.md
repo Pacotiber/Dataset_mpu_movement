@@ -19,7 +19,8 @@ La classe `bruit` regroupe les passages où aucun geste n'est fait : capteur imm
 
 - `raw/session_<date>_<heure>.csv` contient une séance d'enregistrement complète.
 - `raw/session_<date>_<heure>.json` contient les métadonnées de la séance : fréquence mesurée, mode, statut et liste des répétitions.
-- `classes/<classe>/<session>_segNNN.csv` contient une répétition par fichier, rangée par classe.
+- `classes/<classe>/<classe>_NNN.csv` contient une répétition par fichier, rangée par classe (par exemple `classes/bruit/bruit_001.csv`).
+- `classes/correspondance.csv` indique, pour chaque fichier, sa séance (`session_id`) et son numéro de répétition (`segment_id`). Ces deux informations sont aussi dans les colonnes du CSV.
 
 Une répétition dure environ 2 s, soit environ 600 lignes.
 
