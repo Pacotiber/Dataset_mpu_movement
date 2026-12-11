@@ -1,6 +1,11 @@
 # Dataset MPU6050 : mouvements
 
-Enregistrements IMU (accéléromètre + gyroscope) d'un MPU6050 relié à un ESP32, échantillonnés à **300 Hz**.
+Enregistrements IMU (accéléromètre + gyroscope) d'un MPU6050 relié à un ESP32. Ils ont été enregistrés à **300 Hz** et sont aussi disponibles à **100 Hz** :
+
+| Fréquence | Dossiers |
+|---|---|
+| **300 Hz** (enregistrement d'origine) | `raw/`, `classes/`, `normalized/` |
+| **100 Hz** (sous-échantillonné) | `100hz/raw/`, `100hz/classes/`, `100hz/normalized/` |
 
 ## Classes
 
@@ -22,7 +27,7 @@ La classe `bruit` regroupe les passages où aucun geste n'est fait : capteur imm
 - `classes/<classe>/<classe>_NNN.csv` contient une répétition par fichier, rangée par classe (par exemple `classes/bruit/bruit_001.csv`).
 - `classes/correspondance.csv` indique, pour chaque fichier, sa séance (`session_id`) et son numéro de répétition (`segment_id`). Ces deux informations sont aussi dans les colonnes du CSV.
 
-Une répétition dure environ 2 s, soit environ 600 lignes.
+Une répétition dure environ 2 s, soit environ 600 lignes à 300 Hz et 200 lignes à 100 Hz.
 
 ## Colonnes
 
@@ -36,11 +41,11 @@ Une répétition dure environ 2 s, soit environ 600 lignes.
 | `ax`, `ay`, `az` | accélération en g (plage ±2 g) |
 | `gx`, `gy`, `gz` | vitesse angulaire en °/s (plage ±250 °/s), gyroscope calibré au démarrage |
 
-Les fichiers de `raw/` et `classes/` sont bruts, **non normalisés**.
+Les fichiers de `raw/` et `classes/` (et de `100hz/raw/`, `100hz/classes/`) sont bruts, **non normalisés**.
 
 ## Données normalisées
 
-`normalized/classes/<classe>/<classe>_NNN.csv` contient les mêmes répétitions, avec les mêmes noms de fichiers, normalisées par axe : z = (x − moyenne) / écart-type.
+`normalized/classes/<classe>/<classe>_NNN.csv` contient les mêmes répétitions, avec les mêmes noms de fichiers, normalisées par axe : z = (x − moyenne) / écart-type. `100hz/normalized/` contient la même chose à 100 Hz.
 
 La normalisation utilisée est celle du dataset de Romain, la même sur les branches `data_paco` et `data_romain`. Les deux jeux sont donc directement comparables et peuvent être mélangés. Les valeurs sont dans `normalized/normalization.json` :
 
