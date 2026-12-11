@@ -1,0 +1,143 @@
+{
+  "mode": "guided",
+  "port": "COM6",
+  "movements": [
+    "bruit"
+  ],
+  "segment_seconds": 2.0,
+  "repetitions": 20,
+  "pause_seconds": 1.0,
+  "countdown_seconds": 5.0,
+  "order": "blocs",
+  "gyro_calibration_seen": true,
+  "session_id": "session_20261211_121114",
+  "started_at": "2026-12-11T12:11:14",
+  "status": "terminee",
+  "ended_at": "2026-12-11T12:12:18",
+  "rows": 3997,
+  "rows_per_label": {
+    "bruit": 3997
+  },
+  "measured_hz": 100.01,
+  "recorded_seconds": 40.0,
+  "segments": [
+    {
+      "segment_id": 0,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 1,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 2,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 3,
+      "label": "bruit",
+      "rows": 197
+    },
+    {
+      "segment_id": 4,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 5,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 6,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 7,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 8,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 9,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 10,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 11,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 12,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 13,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 14,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 15,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 16,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 17,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 18,
+      "label": "bruit",
+      "rows": 200
+    },
+    {
+      "segment_id": 19,
+      "label": "bruit",
+      "rows": 200
+    }
+  ],
+  "channels": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "units": {
+    "ax": "g",
+    "ay": "g",
+    "az": "g",
+    "gx": "deg/s",
+    "gy": "deg/s",
+    "gz": "deg/s"
+  },
+  "downsampled_from_hz": 300.04,
+  "downsampling": "moyenne de 3 échantillons consécutifs (300 Hz -> 100 Hz)"
+}

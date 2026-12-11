@@ -1,0 +1,58 @@
+{
+  "mode": "guided",
+  "port": "COM6",
+  "movements": [
+    "bruit"
+  ],
+  "segment_seconds": 3.0,
+  "repetitions": 100,
+  "pause_seconds": 1.0,
+  "countdown_seconds": 5.0,
+  "order": "blocs",
+  "gyro_calibration_seen": true,
+  "session_id": "session_20261211_120026",
+  "started_at": "2026-12-11T12:00:26",
+  "status": "arretee",
+  "ended_at": "2026-12-11T12:00:46",
+  "rows": 899,
+  "rows_per_label": {
+    "bruit": 899
+  },
+  "measured_hz": 100.01,
+  "recorded_seconds": 9.0,
+  "segments": [
+    {
+      "segment_id": 0,
+      "label": "bruit",
+      "rows": 300
+    },
+    {
+      "segment_id": 1,
+      "label": "bruit",
+      "rows": 300
+    },
+    {
+      "segment_id": 2,
+      "label": "bruit",
+      "rows": 299
+    }
+  ],
+  "channels": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "units": {
+    "ax": "g",
+    "ay": "g",
+    "az": "g",
+    "gx": "deg/s",
+    "gy": "deg/s",
+    "gz": "deg/s"
+  },
+  "downsampled_from_hz": 300.04,
+  "downsampling": "moyenne de 3 échantillons consécutifs (300 Hz -> 100 Hz)"
+}
