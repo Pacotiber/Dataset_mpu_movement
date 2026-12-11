@@ -1,0 +1,47 @@
+{
+  "methode": "z-score par axe : z = (x - moyenne) / ecart_type",
+  "source": "essais REELS d'Oscar seulement (185 fichiers, 37000 echantillons), capteur brut non calibre, axes du capteur",
+  "unites_avant": {
+    "ax": "g",
+    "ay": "g",
+    "az": "g",
+    "gx": "deg/s",
+    "gy": "deg/s",
+    "gz": "deg/s"
+  },
+  "mean": {
+    "ax": 0.07439395135135388,
+    "ay": 0.09274935945946154,
+    "az": 1.0107104054054017,
+    "gx": -10.358734156757444,
+    "gy": -4.924501281080888,
+    "gz": -0.21962059459456829
+  },
+  "std": {
+    "ax": 0.3896556710678072,
+    "ay": 0.2913904796912857,
+    "az": 0.558120408486402,
+    "gx": 80.09128304261729,
+    "gy": 34.883554780955954,
+    "gz": 57.01244598965749
+  },
+  "controle_tout_le_jeu": {
+    "mean_z": {
+      "ax": 0.0275,
+      "ay": 0.1465,
+      "az": -0.1083,
+      "gx": -0.0059,
+      "gy": -0.0167,
+      "gz": -0.0013
+    },
+    "std_z": {
+      "ax": 1.0425,
+      "ay": 1.1582,
+      "az": 1.0986,
+      "gx": 1.0408,
+      "gy": 1.0594,
+      "gz": 1.0314
+    }
+  },
+  "attention": "Les branches data_paco et data_romain utilisent la normalisation de Romain : pour melanger les jeux, renormaliser classes/ (brut) avec une seule et meme paire moyenne/ecart type."
+}
