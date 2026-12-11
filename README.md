@@ -64,3 +64,12 @@ La normalisation utilisée est celle du dataset de Romain, la même sur les bran
 | gz (°/s) | 17.1487 | 118.8914 |
 
 Sur cette branche, les fichiers normalisés redonnent les z-scores d'origine de Romain, à 10⁻⁵ près.
+
+## Version 100 Hz
+
+`100hz/` contient les mêmes données sous-échantillonnées à **100 Hz**, avec la même organisation :
+- `100hz/raw/` : les séances complètes, dont le `.json` indique `measured_hz` ≈ 100 et `downsampled_from_hz` ≈ 300 ;
+- `100hz/classes/<classe>/<classe>_NNN.csv` : les répétitions, environ 200 lignes pour 2 s ;
+- `100hz/normalized/` : ces répétitions normalisées, avec la même moyenne et le même écart-type qu'au-dessus.
+
+Chaque groupe de 3 échantillons consécutifs d'une même répétition est remplacé par leur moyenne. Cette moyenne sert de filtre passe-bas et limite le repliement de spectre. Le temps `t` est celui de l'échantillon du milieu. Un reste de 1 ou 2 échantillons en fin de répétition est laissé de côté.
