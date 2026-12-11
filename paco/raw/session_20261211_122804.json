@@ -1,0 +1,246 @@
+{
+  "mode": "guided",
+  "port": "COM6",
+  "movements": [
+    "bruit"
+  ],
+  "segment_seconds": 2.0,
+  "repetitions": 100,
+  "pause_seconds": 0.0,
+  "countdown_seconds": 0.0,
+  "order": "blocs",
+  "gyro_calibration_seen": true,
+  "session_id": "session_20261211_122804",
+  "started_at": "2026-12-11T12:28:04",
+  "status": "arretee",
+  "ended_at": "2026-12-11T12:29:28",
+  "rows": 24604,
+  "rows_per_label": {
+    "bruit": 24604
+  },
+  "measured_hz": 300.04,
+  "recorded_seconds": 82.0,
+  "segments": [
+    {
+      "segment_id": 0,
+      "label": "bruit",
+      "rows": 602
+    },
+    {
+      "segment_id": 1,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 2,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 3,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 4,
+      "label": "bruit",
+      "rows": 597
+    },
+    {
+      "segment_id": 5,
+      "label": "bruit",
+      "rows": 603
+    },
+    {
+      "segment_id": 6,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 7,
+      "label": "bruit",
+      "rows": 598
+    },
+    {
+      "segment_id": 8,
+      "label": "bruit",
+      "rows": 602
+    },
+    {
+      "segment_id": 9,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 10,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 11,
+      "label": "bruit",
+      "rows": 601
+    },
+    {
+      "segment_id": 12,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 13,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 14,
+      "label": "bruit",
+      "rows": 597
+    },
+    {
+      "segment_id": 15,
+      "label": "bruit",
+      "rows": 603
+    },
+    {
+      "segment_id": 16,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 17,
+      "label": "bruit",
+      "rows": 597
+    },
+    {
+      "segment_id": 18,
+      "label": "bruit",
+      "rows": 603
+    },
+    {
+      "segment_id": 19,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 20,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 21,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 22,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 23,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 24,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 25,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 26,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 27,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 28,
+      "label": "bruit",
+      "rows": 597
+    },
+    {
+      "segment_id": 29,
+      "label": "bruit",
+      "rows": 603
+    },
+    {
+      "segment_id": 30,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 31,
+      "label": "bruit",
+      "rows": 597
+    },
+    {
+      "segment_id": 32,
+      "label": "bruit",
+      "rows": 603
+    },
+    {
+      "segment_id": 33,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 34,
+      "label": "bruit",
+      "rows": 601
+    },
+    {
+      "segment_id": 35,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 36,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 37,
+      "label": "bruit",
+      "rows": 596
+    },
+    {
+      "segment_id": 38,
+      "label": "bruit",
+      "rows": 604
+    },
+    {
+      "segment_id": 39,
+      "label": "bruit",
+      "rows": 597
+    },
+    {
+      "segment_id": 40,
+      "label": "bruit",
+      "rows": 603
+    }
+  ],
+  "channels": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "units": {
+    "ax": "g",
+    "ay": "g",
+    "az": "g",
+    "gx": "deg/s",
+    "gy": "deg/s",
+    "gz": "deg/s"
+  }
+}

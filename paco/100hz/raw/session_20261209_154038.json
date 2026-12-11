@@ -1,0 +1,1550 @@
+{
+  "mode": "guided",
+  "port": "COM6",
+  "movements": [
+    "expe",
+    "cercle",
+    "eclair",
+    "fente",
+    "huit",
+    "bruit"
+  ],
+  "segment_seconds": 2.0,
+  "repetitions": 100,
+  "pause_seconds": 1.0,
+  "countdown_seconds": 1.0,
+  "order": "blocs",
+  "gyro_calibration_seen": true,
+  "session_id": "session_20261209_154038",
+  "started_at": "2026-12-09T15:40:38",
+  "status": "arretee",
+  "ended_at": "2026-12-09T16:00:05",
+  "rows": 59995,
+  "rows_per_label": {
+    "expe": 19998,
+    "cercle": 19999,
+    "eclair": 19998
+  },
+  "measured_hz": 100.0,
+  "recorded_seconds": 600.0,
+  "segments": [
+    {
+      "segment_id": 0,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 1,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 2,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 3,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 4,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 5,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 6,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 7,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 8,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 9,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 10,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 11,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 12,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 13,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 14,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 15,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 16,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 17,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 18,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 19,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 20,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 21,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 22,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 23,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 24,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 25,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 26,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 27,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 28,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 29,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 30,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 31,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 32,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 33,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 34,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 35,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 36,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 37,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 38,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 39,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 40,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 41,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 42,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 43,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 44,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 45,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 46,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 47,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 48,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 49,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 50,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 51,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 52,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 53,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 54,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 55,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 56,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 57,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 58,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 59,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 60,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 61,
+      "label": "expe",
+      "rows": 199
+    },
+    {
+      "segment_id": 62,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 63,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 64,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 65,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 66,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 67,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 68,
+      "label": "expe",
+      "rows": 199
+    },
+    {
+      "segment_id": 69,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 70,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 71,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 72,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 73,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 74,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 75,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 76,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 77,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 78,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 79,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 80,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 81,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 82,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 83,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 84,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 85,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 86,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 87,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 88,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 89,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 90,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 91,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 92,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 93,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 94,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 95,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 96,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 97,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 98,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 99,
+      "label": "expe",
+      "rows": 200
+    },
+    {
+      "segment_id": 100,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 101,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 102,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 103,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 104,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 105,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 106,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 107,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 108,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 109,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 110,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 111,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 112,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 113,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 114,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 115,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 116,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 117,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 118,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 119,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 120,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 121,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 122,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 123,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 124,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 125,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 126,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 127,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 128,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 129,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 130,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 131,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 132,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 133,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 134,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 135,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 136,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 137,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 138,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 139,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 140,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 141,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 142,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 143,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 144,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 145,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 146,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 147,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 148,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 149,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 150,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 151,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 152,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 153,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 154,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 155,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 156,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 157,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 158,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 159,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 160,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 161,
+      "label": "cercle",
+      "rows": 199
+    },
+    {
+      "segment_id": 162,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 163,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 164,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 165,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 166,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 167,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 168,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 169,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 170,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 171,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 172,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 173,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 174,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 175,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 176,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 177,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 178,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 179,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 180,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 181,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 182,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 183,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 184,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 185,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 186,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 187,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 188,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 189,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 190,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 191,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 192,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 193,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 194,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 195,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 196,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 197,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 198,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 199,
+      "label": "cercle",
+      "rows": 200
+    },
+    {
+      "segment_id": 200,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 201,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 202,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 203,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 204,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 205,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 206,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 207,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 208,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 209,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 210,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 211,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 212,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 213,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 214,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 215,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 216,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 217,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 218,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 219,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 220,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 221,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 222,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 223,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 224,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 225,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 226,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 227,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 228,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 229,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 230,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 231,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 232,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 233,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 234,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 235,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 236,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 237,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 238,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 239,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 240,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 241,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 242,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 243,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 244,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 245,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 246,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 247,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 248,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 249,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 250,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 251,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 252,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 253,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 254,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 255,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 256,
+      "label": "eclair",
+      "rows": 199
+    },
+    {
+      "segment_id": 257,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 258,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 259,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 260,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 261,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 262,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 263,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 264,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 265,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 266,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 267,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 268,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 269,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 270,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 271,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 272,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 273,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 274,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 275,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 276,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 277,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 278,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 279,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 280,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 281,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 282,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 283,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 284,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 285,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 286,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 287,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 288,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 289,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 290,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 291,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 292,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 293,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 294,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 295,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 296,
+      "label": "eclair",
+      "rows": 199
+    },
+    {
+      "segment_id": 297,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 298,
+      "label": "eclair",
+      "rows": 200
+    },
+    {
+      "segment_id": 299,
+      "label": "eclair",
+      "rows": 200
+    }
+  ],
+  "channels": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "units": {
+    "ax": "g",
+    "ay": "g",
+    "az": "g",
+    "gx": "deg/s",
+    "gy": "deg/s",
+    "gz": "deg/s"
+  },
+  "downsampled_from_hz": 300.0,
+  "downsampling": "moyenne de 3 échantillons consécutifs (300 Hz -> 100 Hz)"
+}

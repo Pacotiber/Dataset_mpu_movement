@@ -1,0 +1,141 @@
+{
+  "mode": "guided",
+  "port": "COM6",
+  "movements": [
+    "bruit"
+  ],
+  "segment_seconds": 2.0,
+  "repetitions": 20,
+  "pause_seconds": 1.0,
+  "countdown_seconds": 5.0,
+  "order": "blocs",
+  "gyro_calibration_seen": true,
+  "session_id": "session_20261211_120052",
+  "started_at": "2026-12-11T12:00:52",
+  "status": "terminee",
+  "ended_at": "2026-12-11T12:01:56",
+  "rows": 12009,
+  "rows_per_label": {
+    "bruit": 12009
+  },
+  "measured_hz": 300.01,
+  "recorded_seconds": 40.0,
+  "segments": [
+    {
+      "segment_id": 0,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 1,
+      "label": "bruit",
+      "rows": 603
+    },
+    {
+      "segment_id": 2,
+      "label": "bruit",
+      "rows": 602
+    },
+    {
+      "segment_id": 3,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 4,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 5,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 6,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 7,
+      "label": "bruit",
+      "rows": 597
+    },
+    {
+      "segment_id": 8,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 9,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 10,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 11,
+      "label": "bruit",
+      "rows": 603
+    },
+    {
+      "segment_id": 12,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 13,
+      "label": "bruit",
+      "rows": 599
+    },
+    {
+      "segment_id": 14,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 15,
+      "label": "bruit",
+      "rows": 605
+    },
+    {
+      "segment_id": 16,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 17,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 18,
+      "label": "bruit",
+      "rows": 600
+    },
+    {
+      "segment_id": 19,
+      "label": "bruit",
+      "rows": 600
+    }
+  ],
+  "channels": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "units": {
+    "ax": "g",
+    "ay": "g",
+    "az": "g",
+    "gx": "deg/s",
+    "gy": "deg/s",
+    "gz": "deg/s"
+  }
+}

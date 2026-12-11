@@ -1,31 +1,25 @@
 # Dataset MPU6050 : mouvements
 
-Enregistrements IMU (accéléromètre + gyroscope) d'un MPU6050 relié à un ESP32. La fréquence dépend de la branche : voir le tableau ci-dessous.
+Enregistrements IMU (accéléromètre + gyroscope) de capteurs MPU6050 reliés à des ESP32, faits par plusieurs personnes. Les classes sont : bruit, cercle, eclair, expe, huit et triangle.
 
-Les classes sont : bruit, cercle, eclair, expe, huit et triangle.
+Toutes les données sont sur `main`, avec un dossier par personne. Chaque dossier garde le format d'origine de son auteur : la fréquence et l'organisation varient d'un dossier à l'autre.
 
-Les données sont rangées par personne, une branche chacune :
+| Dossier | Personne | Contenu |
+|---|---|---|
+| [`paco/`](paco) | Paco | 10 séances, 713 répétitions (bruit, cercle, eclair, expe, huit, triangle). 300 Hz dans `raw/`, `classes/` et `normalized/` ; 100 Hz dans `100hz/` |
+| [`romain/`](romain) | Romain | 1039 répétitions réelles et synthétiques, 6 classes. 300 Hz dans `raw/`, `classes/` et `normalized/` ; 100 Hz dans `100hz/` |
+| [`maxime/`](maxime) | Maxime | 5 classes x 200 répétitions, 100 Hz, normalisées (`<classe>/`) |
+| [`jolann/`](jolann) | Jolann | 6 classes x 100 répétitions (`jolann_<classe>_NNN.csv`) |
+| [`aude/`](aude) | Aude | 5 classes x 100 répétitions, 300 Hz (`classes/`) |
+| [`oscar/`](oscar) | Oscar | 6 classes, 100 Hz, réelles et synthétiques (`classes/`) |
+| [`mahel/`](mahel) | Mahel | 5 classes x 200 répétitions, 100 Hz, normalisées (`<classe>/`) |
 
-| Branche | Contenu |
-|---|---|
-| [`data_paco`](../../tree/data_paco) | enregistrements de Paco : 10 séances, 713 répétitions, à 300 Hz et à 100 Hz (dossier `100hz/`) |
-| [`data_romain`](../../tree/data_romain) | données de Romain : 1039 répétitions, réelles et synthétiques, à 300 Hz et à 100 Hz (dossier `100hz/`) |
-| [`data_maxime`](../../tree/data_maxime) | données de Maxime : 5 classes x 200 répétitions, à 100 Hz, normalisées |
-| [`data_jolann`](../../tree/data_jolann) | données de Jolann : 6 classes x 100 répétitions (dossier `data-jolann/`) |
-| [`data_aude`](../../tree/data_aude) | données d'Aude : 5 classes x 100 répétitions |
-| [`data_oscar`](../../tree/data_oscar) | données d'Oscar : 6 classes, à 100 Hz, réelles et synthétiques (dossier `oscar/classes/`) |
-| [`data_mahel`](../../tree/data_mahel) | données de Mahel : 5 classes x 200 répétitions, à 100 Hz, normalisées (dossier `data_mahel/`) |
+Chaque dossier qui a un `README.md` y décrit ses colonnes, ses unités et sa normalisation. Avant de mélanger plusieurs dossiers, vérifie qu'ils sont à la même fréquence et dans la même unité (brutes ou normalisées).
 
-Les branches `data_paco` et `data_romain` ont le même format :
-- `raw/` contient les séances complètes à 300 Hz, en CSV avec leur fichier JSON de métadonnées ;
-- `classes/<classe>/` contient une répétition par fichier, à 300 Hz ;
-- `normalized/` contient les répétitions normalisées ;
-- `100hz/` contient les mêmes dossiers sous-échantillonnés à 100 Hz, par moyenne de 3 échantillons consécutifs.
+Les branches `data_<personne>` existent toujours. Elles contiennent les mêmes données avec leur historique.
 
-Les colonnes sont `session_id, segment_id, label, sample_idx, t, ax, ay, az, gx, gy, gz`. Les accélérations sont en g et les vitesses angulaires en °/s.
-
-Pour récupérer une branche :
+Pour tout récupérer :
 
 ```
-git clone -b data_paco https://github.com/Pacotiber/Dataset_mpu_movement.git
+git clone https://github.com/Pacotiber/Dataset_mpu_movement.git
 ```

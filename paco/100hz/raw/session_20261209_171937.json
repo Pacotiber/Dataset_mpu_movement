@@ -1,0 +1,543 @@
+{
+  "mode": "guided",
+  "port": "COM6",
+  "movements": [
+    "huit"
+  ],
+  "segment_seconds": 2.0,
+  "repetitions": 100,
+  "pause_seconds": 1.0,
+  "countdown_seconds": 1.0,
+  "order": "blocs",
+  "gyro_calibration_seen": true,
+  "session_id": "session_20261209_171937",
+  "started_at": "2026-12-09T17:19:37",
+  "status": "terminee",
+  "ended_at": "2026-12-09T17:26:35",
+  "rows": 19999,
+  "rows_per_label": {
+    "huit": 19999
+  },
+  "measured_hz": 100.0,
+  "recorded_seconds": 200.0,
+  "segments": [
+    {
+      "segment_id": 0,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 1,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 2,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 3,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 4,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 5,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 6,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 7,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 8,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 9,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 10,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 11,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 12,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 13,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 14,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 15,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 16,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 17,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 18,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 19,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 20,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 21,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 22,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 23,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 24,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 25,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 26,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 27,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 28,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 29,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 30,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 31,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 32,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 33,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 34,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 35,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 36,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 37,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 38,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 39,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 40,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 41,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 42,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 43,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 44,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 45,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 46,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 47,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 48,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 49,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 50,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 51,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 52,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 53,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 54,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 55,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 56,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 57,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 58,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 59,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 60,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 61,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 62,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 63,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 64,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 65,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 66,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 67,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 68,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 69,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 70,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 71,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 72,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 73,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 74,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 75,
+      "label": "huit",
+      "rows": 199
+    },
+    {
+      "segment_id": 76,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 77,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 78,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 79,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 80,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 81,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 82,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 83,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 84,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 85,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 86,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 87,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 88,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 89,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 90,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 91,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 92,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 93,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 94,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 95,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 96,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 97,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 98,
+      "label": "huit",
+      "rows": 200
+    },
+    {
+      "segment_id": 99,
+      "label": "huit",
+      "rows": 200
+    }
+  ],
+  "channels": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "units": {
+    "ax": "g",
+    "ay": "g",
+    "az": "g",
+    "gx": "deg/s",
+    "gy": "deg/s",
+    "gz": "deg/s"
+  },
+  "downsampled_from_hz": 300.01,
+  "downsampling": "moyenne de 3 échantillons consécutifs (300 Hz -> 100 Hz)"
+}
