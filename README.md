@@ -11,7 +11,7 @@ Les données sont rangées par personne, une branche chacune :
 | [`data_paco`](../../tree/data_paco) | enregistrements de Paco : 10 séances, 713 répétitions |
 | [`data_romain`](../../tree/data_romain) | données de Romain : 1039 répétitions, réelles et synthétiques |
 | [`data_maxime`](../../tree/data_maxime) | données de Maxime : 5 classes x 200 répétitions, à 100 Hz, normalisées |
-| [`data_jolann`](../../tree/data_jolann) | données de Jolann : 100 répétitions de bruit (dossier `data-jolann/`) |
+| [`data_jolann`](../../tree/data_jolann) | données de Jolann : 6 classes x 100 répétitions (dossier `data-jolann/`) |
 | [`data_aude`](../../tree/data_aude) | Aude : données à venir |
 
 Les branches `data_paco` et `data_romain` ont le même format :
