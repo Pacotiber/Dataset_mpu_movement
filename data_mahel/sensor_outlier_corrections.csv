@@ -1,0 +1,9 @@
+source_file,class,split,axis,corrected_value_count
+data/cercle/mahel_cercle_021.csv,cercle,train,ax,13
+data/expe/mahel_expe_023.csv,expe,train,ax,11
+data/expe/mahel_expe_034.csv,expe,train,ax,14
+data/huit/mahel_huit_001.csv,huit,test,ax,7
+data/huit/mahel_huit_001.csv,huit,test,ay,6
+data/huit/mahel_huit_004.csv,huit,validation,ax,9
+data/triangle/mahel_triangle_008.csv,triangle,train,ax,9
+data/triangle/mahel_triangle_050.csv,triangle,train,ax,7

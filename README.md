@@ -4,15 +4,16 @@ Enregistrements IMU (accéléromètre + gyroscope) d'un MPU6050 relié à un ESP
 
 Les classes sont : bruit, cercle, eclair, expe, huit et triangle.
 
-Les données sont rangées par personne, une branche chacune :
+Les données sont principalement rangées par personne, sur des branches dédiées. Le jeu de Mahel est disponible dans le dossier `data_mahel/` :
 
-| Branche | Contenu |
+| Emplacement | Contenu |
 |---|---|
 | [`data_paco`](../../tree/data_paco) | enregistrements de Paco : 10 séances, 713 répétitions |
 | [`data_romain`](../../tree/data_romain) | données de Romain : 1039 répétitions, réelles et synthétiques |
 | [`data_maxime`](../../tree/data_maxime) | données de Maxime : 5 classes x 200 répétitions, à 100 Hz, normalisées |
 | [`data_jolann`](../../tree/data_jolann) | données de Jolann : 6 classes x 100 répétitions (dossier `data-jolann/`) |
 | [`data_aude`](../../tree/data_aude) | Aude : données à venir |
+| [`data_mahel/`](../../tree/main/data_mahel) | données de Mahel : 5 classes x 200 répétitions, à 100 Hz, normalisées |
 
 Les branches `data_paco` et `data_romain` ont le même format :
 - `raw/` contient les séances complètes, en CSV avec leur fichier JSON de métadonnées ;
