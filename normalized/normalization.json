@@ -1,0 +1,28 @@
+{
+  "methode": "z-score par axe : z = (x - moyenne) / ecart_type",
+  "source": "normalisation du dataset de Romain (dataset-imu-normalise.json, axis_mean / axis_std)",
+  "unites_avant": {
+    "ax": "g",
+    "ay": "g",
+    "az": "g",
+    "gx": "deg/s",
+    "gy": "deg/s",
+    "gz": "deg/s"
+  },
+  "mean": {
+    "ax": 0.2767404317855835,
+    "ay": 0.07423391193151474,
+    "az": 0.740932047367096,
+    "gx": -12.074417114257812,
+    "gy": 19.363433837890625,
+    "gz": 17.148683547973633
+  },
+  "std": {
+    "ax": 0.7524469494819641,
+    "ay": 0.6275590658187866,
+    "az": 0.6605894565582275,
+    "gx": 114.60528564453125,
+    "gy": 85.33338165283203,
+    "gz": 118.89144897460938
+  }
+}
