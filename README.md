@@ -22,3 +22,4 @@ Pour récupérer une branche :
 ```
 git clone -b data_paco https://github.com/Pacotiber/Dataset_mpu_movement.git
 ```
+Aude : données à venir sur data_aude
