@@ -47,3 +47,20 @@ Le fichier d'origine était normalisé : chaque valeur était un z-score, (x −
 | gz (°/s) | 17.1487 | 118.8914 |
 
 Pour retrouver ses valeurs normalisées, il suffit de recalculer z = (x − moyenne) / écart-type.
+
+## Données normalisées
+
+`normalized/classes/<classe>/<classe>_NNN.csv` contient les mêmes répétitions, avec les mêmes noms de fichiers, normalisées par axe : z = (x − moyenne) / écart-type.
+
+La normalisation utilisée est celle du dataset de Romain, la même sur les branches `data_paco` et `data_romain`. Les deux jeux sont donc directement comparables et peuvent être mélangés. Les valeurs sont dans `normalized/normalization.json` :
+
+| Axe | Moyenne | Écart-type |
+|---|---|---|
+| ax (g) | 0.27674 | 0.75245 |
+| ay (g) | 0.07423 | 0.62756 |
+| az (g) | 0.74093 | 0.66059 |
+| gx (°/s) | -12.0744 | 114.6053 |
+| gy (°/s) | 19.3634 | 85.3334 |
+| gz (°/s) | 17.1487 | 118.8914 |
+
+Sur cette branche, les fichiers normalisés redonnent les z-scores d'origine de Romain, à 10⁻⁵ près.
