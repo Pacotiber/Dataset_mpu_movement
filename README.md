@@ -13,6 +13,7 @@ Toutes les données sont sur `main`, avec un dossier par personne. Chaque dossie
 | [`aude/`](aude) | Aude | 5 classes x 100 répétitions, 300 Hz (`classes/`) |
 | [`oscar/`](oscar) | Oscar | 6 classes, 100 Hz, réelles et synthétiques, normalisées (z-score par axe, colonnes `ax..gz`) (`classes/`) |
 | [`mahel/`](mahel) | Mahel | 5 classes x 200 répétitions, 100 Hz, normalisées (`<classe>/`) |
+| [`julien/`](julien) | Julien | 700 répétitions : bruit, cercle, eclair, expe, huit et triangle. Fichiers de 200 mesures, colonnes `ax_z..gz_z`, normalisés par classe dans `normalized/` |
 
 Chaque dossier qui a un `README.md` y décrit ses colonnes, ses unités et sa normalisation. Avant de mélanger plusieurs dossiers, vérifie qu'ils sont à la même fréquence et dans la même unité (brutes ou normalisées).
 
